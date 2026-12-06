@@ -12,6 +12,21 @@ Date format: `YYYY-MM-DD`
 
 ### Added
 ### Changed
+- **debt:** Added `brew trust` to [README.md](../README.md).
+
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+---
+## [1.51.0] - 2026-12-06
+
+### Added
+### Changed
+- **debt:** Added `brew trust` to [README.md](../README.md).
+- **debt:** Upgraded dependencies to their latest stable versions.
+
 ### Deprecated
 ### Removed
 ### Fixed
@@ -919,7 +934,8 @@ Date format: `YYYY-MM-DD`
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.50.0...HEAD
+[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.51.0...HEAD
+[1.51.0]: https://github.com/sixafter/nanoid-cli/compare/v1.50.0...v1.51.0
 [1.50.0]: https://github.com/sixafter/nanoid-cli/compare/v1.49.0...v1.50.0
 [1.49.0]: https://github.com/sixafter/nanoid-cli/compare/v1.48.2...v1.49.0
 [1.48.2]: https://github.com/sixafter/nanoid-cli/compare/v1.48.1...v1.48.2

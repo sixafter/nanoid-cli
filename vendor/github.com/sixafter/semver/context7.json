@@ -1,0 +1,7 @@
+{
+  "url": "https://context7.com/sixafter/semver",
+  "public_key": "pk_jdSan6ApodKYOWYGMx0Dn",
+  "excludeFolders": [
+    "vendor"
+  ]
+}
