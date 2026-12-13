@@ -12,12 +12,25 @@ Date format: `YYYY-MM-DD`
 
 ### Added
 ### Changed
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+---
+## [1.52.0] - 2026-12-13
+
+### Added
 - **debt:** Added `brew trust` to [README.md](../README.md).
+
+### Changed
+- **debt:** Upgraded to [nanoid](https://github.com/sixafter/nanoid) [v1.69.0](https://github.com/sixafter/nanoid/releases/tag/v1.69.0)
 
 ### Deprecated
 ### Removed
 ### Fixed
 ### Security
+- **risk:** Upgraded to `golang.org/x/crypto` `v0.61.0`.
 
 ---
 ## [1.51.0] - 2026-12-06
@@ -934,7 +947,8 @@ Date format: `YYYY-MM-DD`
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.51.0...HEAD
+[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.52.0...HEAD
+[1.52.0]: https://github.com/sixafter/nanoid-cli/compare/v1.51.0...v1.52.0
 [1.51.0]: https://github.com/sixafter/nanoid-cli/compare/v1.50.0...v1.51.0
 [1.50.0]: https://github.com/sixafter/nanoid-cli/compare/v1.49.0...v1.50.0
 [1.49.0]: https://github.com/sixafter/nanoid-cli/compare/v1.48.2...v1.49.0
