@@ -1,6 +1,6 @@
 # semver: Semantic Versioning for Go
 
-A Semantic Versioning 2.0.0 compliant parser and utility library written in Go.
+A [Semantic Versioning 2.0.0](https://semver.org) compliant parser and utility library written in Go.
 
 Please see the [godoc](https://pkg.go.dev/github.com/sixafter/semver) for detailed documentation. The documentation is also indexed on [Context7](https://context7.com/sixafter/semver) for use with AI coding assistants. Use the library ID `/sixafter/semver` with the Context7 MCP server or any Context7-aware tool.
 
@@ -35,10 +35,10 @@ Please see the [godoc](https://pkg.go.dev/github.com/sixafter/semver) for detail
 To verify the integrity of the release, you can use Cosign to check the signature and checksums. Follow these steps:
 
 ```sh
-# Fetch the latest release tag from GitHub API (e.g., "v1.15.0")
+# Fetch the latest release tag from GitHub API (e.g., "v1.16.0")
 TAG=$(curl -s https://api.github.com/repos/sixafter/semver/releases/latest | jq -r .tag_name)
 
-# Remove leading "v" for filenames (e.g., "v1.15.0" -> "1.15.0")
+# Remove leading "v" for filenames (e.g., "v1.16.0" -> "1.16.0")
 VERSION=${TAG#v}
 
 # ---------------------------------------------------------------------
