@@ -18,6 +18,21 @@ Date format: `YYYY-MM-DD`
 ### Security
 
 ---
+## [1.54.0] - 2026-12-24
+
+### Added
+### Changed
+- **debt:** Upgraded to [nanoid](https://github.com/sixafter/nanoid) [v1.71.0](https://github.com/sixafter/nanoid/releases/tag/v1.71.0)
+- **debt:** Upgraded dependencies to latest stable versions.
+- **debt:** Updated year in copyright headers.
+
+### Deprecated
+### Removed
+### Fixed
+### Security
+- **risk:** Specify full `go version` in [go.mod](../go.mod).
+
+---
 ## [1.53.0] - 2026-12-17
 
 ### Added
@@ -960,7 +975,8 @@ Date format: `YYYY-MM-DD`
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.53.0...HEAD
+[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.54.0...HEAD
+[1.54.0]: https://github.com/sixafter/nanoid-cli/compare/v1.53.0...v1.54.0
 [1.53.0]: https://github.com/sixafter/nanoid-cli/compare/v1.52.0...v1.53.0
 [1.52.0]: https://github.com/sixafter/nanoid-cli/compare/v1.51.0...v1.52.0
 [1.51.0]: https://github.com/sixafter/nanoid-cli/compare/v1.50.0...v1.51.0
