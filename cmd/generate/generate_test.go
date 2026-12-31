@@ -61,6 +61,38 @@ func TestGenerateCommand_CustomLength(t *testing.T) {
 	is.Equal(30, len(output), "Expected ID of custom length 30")
 }
 
+func TestGenerateCommand_LengthExceedsUint16(t *testing.T) {
+	is := assert.New(t)
+
+	// 65536 wraps to 0 when converted to uint16
+	cmd := NewGenerateCommand()
+	cmd.SetArgs([]string{"--id-length", "65536"})
+
+	var outBuf, errBuf bytes.Buffer
+	cmd.SetOut(&outBuf)
+	cmd.SetErr(&errBuf)
+
+	err := cmd.Execute()
+	is.NoError(err, "Expected no error when the length exceeds the uint16 range")
+	is.Equal(65536, len(strings.TrimSpace(outBuf.String())), "Expected ID of length 65536")
+}
+
+func TestGenerateCommand_CustomAlphabetNotice(t *testing.T) {
+	is := assert.New(t)
+
+	cmd := NewGenerateCommand()
+	cmd.SetArgs([]string{"--alphabet", "abcdef123456", "--verbose"})
+
+	var outBuf, errBuf bytes.Buffer
+	cmd.SetOut(&outBuf)
+	cmd.SetErr(&errBuf)
+
+	err := cmd.Execute()
+	is.NoError(err)
+	is.Contains(errBuf.String(), "Custom alphabet provided", "Expected the notice on stderr")
+	is.NotContains(outBuf.String(), "Custom alphabet provided", "Expected no notice on stdout")
+}
+
 func TestGenerateCommand_CustomAlphabet(t *testing.T) {
 	is := assert.New(t)
 

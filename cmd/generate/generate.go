@@ -71,17 +71,19 @@ func runGenerate(cmd *cobra.Command, _ []string) error {
 	}
 
 	if fips140.Enabled() {
-		_, _ = fmt.Fprintln(cmd.OutOrStderr(), "FIPS 140 mode is enabled; Nano ID generation is using a FIPS 140 compliant AES-CTR DRBG source.")
+		_, _ = fmt.Fprintln(cmd.ErrOrStderr(), "FIPS 140 mode is enabled; Nano ID generation is using a FIPS 140 compliant AES-CTR DRBG source.")
 	}
 
 	// Configure the Nano ID generator using ConfigOptions
 	var configOpts []nanoid.Option
-	configOpts = append(configOpts, nanoid.WithLengthHint(uint16(idLength)))
+	// The hint only sizes internal buffers and is limited to 16 bits, so cap it rather than let it wrap around.
+	lengthHint := uint16(min(idLength, math.MaxUint16))
+	configOpts = append(configOpts, nanoid.WithLengthHint(lengthHint))
 
 	if alphabet != nanoid.DefaultAlphabet {
 		configOpts = append(configOpts, nanoid.WithAlphabet(alphabet))
 		if verbose {
-			_, _ = fmt.Fprintln(cmd.OutOrStderr(), "Custom alphabet provided. Initializing custom generator.")
+			_, _ = fmt.Fprintln(cmd.ErrOrStderr(), "Custom alphabet provided. Initializing custom generator.")
 		}
 	}
 

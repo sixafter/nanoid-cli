@@ -71,6 +71,12 @@ jobs:
         run: |
           make test
 
+      - name: Test (FIPS 140)
+        env:
+          GODEBUG: fips140=on
+        run: |
+          make test
+
       - name: Cover
         run: |
           make cover
