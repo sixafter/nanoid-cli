@@ -22,10 +22,10 @@ func TestRun_GenerateCommand(t *testing.T) {
 	// Set command-line arguments to simulate "generate" command with count 1
 	os.Args = []string{"nanoid", "generate", "--count", "1"}
 
-	// Capture output
-	var outBuf bytes.Buffer
+	// Capture stdout and stderr separately; notices such as FIPS 140 mode go to stderr
+	var outBuf, errBuf bytes.Buffer
 	cmd.RootCmd.SetOut(&outBuf)
-	cmd.RootCmd.SetErr(&outBuf)
+	cmd.RootCmd.SetErr(&errBuf)
 
 	// Execute Run and check for no errors
 	err := run()

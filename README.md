@@ -33,10 +33,10 @@ using the [NanoID](https://github.com/sixafter/nanoid) Go implementation.
 To verify the integrity of the release, you can use Cosign to check the signature and checksums. Follow these steps:
 
 ```sh
-# Fetch the latest release tag from GitHub API (e.g., "v1.54.0")
+# Fetch the latest release tag from GitHub API (e.g., "v1.55.0")
 TAG=$(curl -s https://api.github.com/repos/sixafter/nanoid-cli/releases/latest | jq -r .tag_name)
 
-# Remove leading "v" for filenames (e.g., "v1.54.0" -> "1.54.0")
+# Remove leading "v" for filenames (e.g., "v1.55.0" -> "1.55.0")
 VERSION=${TAG#v}
 
 # ---------------------------------------------------------------------
@@ -137,7 +137,7 @@ V1StGXR8_Z5jdHi6B-myT
 Generate a Nano ID with a Custom Length:
 
 ```sh
-nanoid generate --length 30
+nanoid generate --id-length 30
 ```
 
 Output:

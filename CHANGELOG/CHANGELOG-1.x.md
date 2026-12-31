@@ -18,6 +18,25 @@ Date format: `YYYY-MM-DD`
 ### Security
 
 ---
+## [1.55.0] - 2026-12-31
+
+### Added
+- **debt:** CI now also runs the tests with FIPS 140 mode enabled.
+
+### Changed
+- **debt:** Upgraded to [nanoid](https://github.com/sixafter/nanoid) [v1.72.0](https://github.com/sixafter/nanoid/releases/tag/v1.72.0)
+- **debt:** Upgraded CI dependencies to latest stable versions.
+
+### Deprecated
+### Removed
+### Fixed
+- **defect:** FIPS 140 and custom alphabet notices now respect Cobra's `SetErr`.
+- **defect:** Fixed "invalid length" error when `--id-length` is a multiple of 65536.
+- **defect:** Fixed [README.md](../README.md) example to use `--id-length`, not `--length`.
+
+### Security
+
+---
 ## [1.54.0] - 2026-12-24
 
 ### Added
@@ -975,7 +994,8 @@ Date format: `YYYY-MM-DD`
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.54.0...HEAD
+[Unreleased]: https://github.com/sixafter/nanoid-cli/compare/v1.55.0...HEAD
+[1.55.0]: https://github.com/sixafter/nanoid-cli/compare/v1.54.0...v1.55.0
 [1.54.0]: https://github.com/sixafter/nanoid-cli/compare/v1.53.0...v1.54.0
 [1.53.0]: https://github.com/sixafter/nanoid-cli/compare/v1.52.0...v1.53.0
 [1.52.0]: https://github.com/sixafter/nanoid-cli/compare/v1.51.0...v1.52.0
